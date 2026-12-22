@@ -5,11 +5,11 @@
 **Universal Console-Style Game Launcher for Windows (PC, Epic Games, Steam & Emulators)**  
 *Desenvolvido por **Nivox***
 
-[![Latest Release](https://shields.io)](https://github.com)
-[![Platform](https://shields.io)](https://github.com)
-[![Framework](https://shields.io)](https://tauri.app)
+`Versão 0.4.4` • `Windows 10 / 11 (x64)` • `Tauri v2 + React`
 
 ### [⬇️ Baixar Última Versão (.exe)](https://github.com)
+
+
 
 </div>
 
@@ -25,7 +25,14 @@ O **Mobius Launcher** é um launcher universal de jogos para PC com visual, sons
 
 ## 📸 Capturas de Tela
 
-*(Arraste aqui 2 ou 3 prints do Mobius para exibi-los automaticamente)*
+<img width="1000" height="538" alt="image" src="https://github.com/user-attachments/assets/e7b03509-4687-4b29-806b-cd565d125a41" /> <img width="1000" height="539" alt="image" src="https://github.com/user-attachments/assets/c434018e-26df-4db5-aba5-2ce3ce518ce7" /> <img width="1023" height="549" alt="image" src="https://github.com/user-attachments/assets/b7bb32d9-6680-473d-a146-46b7fe9109a0" /> <img width="1023" height="551" alt="image" src="https://github.com/user-attachments/assets/769d0728-3708-4459-a485-38084876408d" /> <img width="1023" height="575" alt="image" src="https://github.com/user-attachments/assets/db89fcab-7d6d-428b-826f-a15c97b36005" /> <img width="1023" height="548" alt="image" src="https://github.com/user-attachments/assets/73d5226b-6536-4c70-97f7-a5843e256a55" />
+
+
+
+
+
+
+
 
 ---
 
