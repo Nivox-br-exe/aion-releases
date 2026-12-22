@@ -7,7 +7,7 @@
 
 `Versão 0.4.4` • `Windows 10 / 11 (x64)` • `Tauri v2 + React`
 
-### [⬇️ Baixar Última Versão (.exe)](/Nivox-br-exe/aion-releases/releases/latest)
+### [⬇️ Baixar Última Versão (.exe)](https://github.com/Nivox-br-exe/aion-releases/releases/tag/v0.4.4)
 
 
 
@@ -58,7 +58,7 @@ O **Mobius Launcher** é um launcher universal de jogos para PC com visual, sons
 
 ## 📥 Como Instalar
 
-1. Acesse a página de **[Releases](/Nivox-br-exe/aion-releases/releases/latest)**.
+1. Acesse a página de **[Releases](https://github.com/Nivox-br-exe/aion-releases/releases/tag/v0.4.4)**.
 2. Baixe o instalador **`Mobius_x.x.x_x64-setup.exe`**.
 3. Execute o instalador e abra o **Mobius** pelo atalho criado na Área de Trabalho ou Menu Iniciar.
 
