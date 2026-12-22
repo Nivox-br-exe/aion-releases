@@ -1,1 +1,1 @@
-# aion-releases
+# Mobius Launcher
