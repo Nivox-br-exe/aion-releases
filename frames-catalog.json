@@ -1,0 +1,16 @@
+[
+  { "id": "vice-leonida", "name": "Vice City Neon", "game": "Grand Theft Auto VI", "rarity": "Lendária", "price": 800, "file": "frames/vice-leonida.png" },
+  { "id": "tlou-firefly", "name": "Vaga-Lumes de Seattle", "game": "The Last of Us", "rarity": "Épica", "price": 650, "file": "frames/tlou-firefly.png" },
+  { "id": "re-umbrella-leather", "name": "Divisão S.T.A.R.S.", "game": "Resident Evil", "rarity": "Épica", "price": 650, "file": "frames/re-umbrella-leather.png" },
+  { "id": "rdr2-outlaw", "name": "Fora da Lei de Valentine", "game": "Red Dead Redemption 2", "rarity": "Lendária", "price": 750, "file": "frames/rdr2-outlaw.png" },
+  { "id": "re-biohazard", "name": "Contenção Umbrella", "game": "Resident Evil", "rarity": "Rara", "price": 500, "file": "frames/re-biohazard.png" },
+  { "id": "expedition-33", "name": "Monólito da Expedição 33", "game": "Clair Obscur: Expedition 33", "rarity": "Épica", "price": 650, "file": "frames/expedition-33.png" },
+  { "id": "cyberpunk-samurai", "name": "Lenda de Night City", "game": "Cyberpunk 2077", "rarity": "Lendária", "price": 800, "file": "frames/cyberpunk-samurai.png" },
+  { "id": "elden-malenia", "name": "Lâmina de Malenia", "game": "Elden Ring", "rarity": "Lendária", "price": 800, "file": "frames/elden-malenia.png" },
+  { "id": "zelda-hyrule", "name": "Relíquias de Hyrule", "game": "The Legend of Zelda", "rarity": "Lendária", "price": 750, "file": "frames/zelda-hyrule.png" },
+  { "id": "zelda-compass", "name": "Bússola de Hyrule", "game": "The Legend of Zelda", "rarity": "Épica", "price": 650, "file": "frames/zelda-compass.png" },
+  { "id": "elden-erdtree", "name": "Anel Prístino", "game": "Elden Ring", "rarity": "Lendária", "price": 800, "file": "frames/elden-erdtree.png" },
+  { "id": "ac-creed", "name": "Irmandade dos Assassinos", "game": "Assassin's Creed", "rarity": "Épica", "price": 650, "file": "frames/ac-creed.png" },
+  { "id": "gow-ragnarok", "name": "Fogo e Gelo Nórdico", "game": "God of War Ragnarök", "rarity": "Lendária", "price": 800, "file": "frames/gow-ragnarok.png" },
+  { "id": "witcher-wolf", "name": "Lobo de Kaer Morhen", "game": "The Witcher 3", "rarity": "Lendária", "price": 750, "file": "frames/witcher-wolf.png" }
+]
