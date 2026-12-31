@@ -34,4 +34,22 @@
   { "id": "forza-horizon", "name": "Lenda do Festival Horizon", "game": "Forza Horizon", "rarity": "Lendária", "price": 800, "file": "frames/forza-horizon.png" },
   { "id": "dying-light-uv", "name": "Sobrevivente da Noite", "game": "Dying Light", "rarity": "Lendária", "price": 750, "file": "frames/dying-light-uv.png" }
   { "id": "doom-slayer", "name": "Fúria do Slayer", "game": "DOOM Eternal", "rarity": "Lendária", "price": 800, "file": "frames/doom-slayer.png" }
+    { "id": "alan-wake-2", "name": "O Lugar Obscuro", "game": "Alan Wake 2", "rarity": "Lendária", "price": 800, "file": "frames/alan-wake-2.png" },
+  { "id": "baldurs-gate-3", "name": "Dado do Destino (D20)", "game": "Baldur's Gate 3", "rarity": "Lendária", "price": 800, "file": "frames/baldurs-gate-3.png" },
+  { "id": "bioshock-rapture", "name": "Escafandro de Rapture", "game": "BioShock", "rarity": "Lendária", "price": 800, "file": "frames/bioshock-rapture.png" },
+  { "id": "control-bureau", "name": "Pirâmide Invertida", "game": "Control", "rarity": "Épica", "price": 650, "file": "frames/control-bureau.png" },
+  { "id": "crimson-desert", "name": "Lobo de Pywel", "game": "Crimson Desert", "rarity": "Lendária", "price": 750, "file": "frames/crimson-desert.png" },
+  { "id": "dark-souls-3", "name": "Alma das Cinzas", "game": "Dark Souls III", "rarity": "Lendária", "price": 800, "file": "frames/dark-souls-3.png" },
+  { "id": "devil-may-cry-5", "name": "Sangue de Sparda", "game": "Devil May Cry 5", "rarity": "Lendária", "price": 800, "file": "frames/devil-may-cry-5.png" },
+  { "id": "horizon-aloy", "name": "Caçadora das Máquinas", "game": "Horizon Forbidden West", "rarity": "Lendária", "price": 800, "file": "frames/horizon-aloy.png" },
+  { "id": "judas-mayflower", "name": "Máscara de Mayflower", "game": "Judas", "rarity": "Épica", "price": 650, "file": "frames/judas-mayflower.png" },
+  { "id": "monster-hunter-wilds", "name": "Caçador das Terras Proibidas", "game": "Monster Hunter Wilds", "rarity": "Lendária", "price": 750, "file": "frames/monster-hunter-wilds.png" },
+  { "id": "nier-automata", "name": "Unidade YoRHa 2B", "game": "NieR:Automata", "rarity": "Lendária", "price": 800, "file": "frames/nier-automata.png" },
+  { "id": "outlast-2", "name": "Evangélio de Temple Gate", "game": "Outlast 2", "rarity": "Épica", "price": 650, "file": "frames/outlast-2.png" },
+  { "id": "outlast-asylum", "name": "Visão Noturna: Mount Massive", "game": "Outlast", "rarity": "Épica", "price": 650, "file": "frames/outlast-asylum.png" },
+  { "id": "persona-5-joker", "name": "Ladrão Fantasma", "game": "Persona 5", "rarity": "Lendária", "price": 800, "file": "frames/persona-5-joker.png" },
+  { "id": "phantom-blade", "name": "Lâmina Fantasma", "game": "Phantom Blade Zero", "rarity": "Lendária", "price": 750, "file": "frames/phantom-blade.png" },
+  { "id": "sekiro-shinobi", "name": "Lobo de Um Braço Só", "game": "Sekiro: Shadows Die Twice", "rarity": "Lendária", "price": 800, "file": "frames/sekiro-shinobi.png" },
+  { "id": "silent-hill-2", "name": "Névoa de Silent Hill", "game": "Silent Hill 2", "rarity": "Épica", "price": 650, "file": "frames/silent-hill-2.png" },
+  { "id": "wolverine-logan", "name": "Garras de Adamantium", "game": "Marvel's Wolverine", "rarity": "Lendária", "price": 800, "file": "frames/wolverine-logan.png" }
 ]
