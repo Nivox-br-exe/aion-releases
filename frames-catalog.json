@@ -34,7 +34,7 @@
   { "id": "forza-horizon", "name": "Lenda do Festival Horizon", "game": "Forza Horizon", "rarity": "Lendária", "price": 800, "file": "frames/forza-horizon.png" },
   { "id": "dying-light-uv", "name": "Sobrevivente da Noite", "game": "Dying Light", "rarity": "Lendária", "price": 750, "file": "frames/dying-light-uv.png" }
   { "id": "doom-slayer", "name": "Fúria do Slayer", "game": "DOOM Eternal", "rarity": "Lendária", "price": 800, "file": "frames/doom-slayer.png" }
-    { "id": "alan-wake-2", "name": "O Lugar Obscuro", "game": "Alan Wake 2", "rarity": "Lendária", "price": 800, "file": "frames/alan-wake-2.png" },
+  { "id": "alan-wake-2", "name": "O Lugar Obscuro", "game": "Alan Wake 2", "rarity": "Lendária", "price": 800, "file": "frames/alan-wake-2.png" },
   { "id": "baldurs-gate-3", "name": "Dado do Destino (D20)", "game": "Baldur's Gate 3", "rarity": "Lendária", "price": 800, "file": "frames/baldurs-gate-3.png" },
   { "id": "bioshock-rapture", "name": "Escafandro de Rapture", "game": "BioShock", "rarity": "Lendária", "price": 800, "file": "frames/bioshock-rapture.png" },
   { "id": "control-bureau", "name": "Pirâmide Invertida", "game": "Control", "rarity": "Épica", "price": 650, "file": "frames/control-bureau.png" },
