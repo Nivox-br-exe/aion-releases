@@ -33,4 +33,5 @@
   { "id": "days-gone-farewell", "name": "Estrada de Farewell", "game": "Days Gone", "rarity": "Lendária", "price": 750, "file": "frames/days-gone-farewell.png" },
   { "id": "forza-horizon", "name": "Lenda do Festival Horizon", "game": "Forza Horizon", "rarity": "Lendária", "price": 800, "file": "frames/forza-horizon.png" },
   { "id": "dying-light-uv", "name": "Sobrevivente da Noite", "game": "Dying Light", "rarity": "Lendária", "price": 750, "file": "frames/dying-light-uv.png" }
+  { "id": "doom-slayer", "name": "Fúria do Slayer", "game": "DOOM Eternal", "rarity": "Lendária", "price": 800, "file": "frames/doom-slayer.png" }
 ]
